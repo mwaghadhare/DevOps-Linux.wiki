@@ -177,3 +177,18 @@ tail
 ### My favourite:
 * Which is the default authentication method in linux? 
 * How to prioritize hostname resolve?
+* Linux boot up process. DNS and HTTP protocol internals. What is the Linux filesystem. What happens in the operation system while you are typing URL in your favourite browser and so forth.
+* What does strace do?
+* What is a Linux command to show if your CPU is having problems.
+* Explain how traceroute works.
+* Describe in as much detail as possible what happens when you type `curl http://xe.com` into your terminal.
+* Draw on the whiteboard a high-level, abstract architecture for S3.
+* Write some code to parse an apache log file, grouping requests by /24 subnet and month and then give me the top 10 subnets from each month
+* What is a Linux command to show if your CPU is having problems.
+* In DNS, what is an A record, CNAME, TTL, negaive TTL, SOA.
+* different HTTP status code.
+* Write code to parse generic web logs and format it in different ways
+* ssh connection, networking and website architecture
+* Parse a log except, providing a csv of the count of each proc per DTTM.
+*  Print all statistics of every process name and its log for every minute of a piece of system log.
+*  Different backup software define backup levels in different ways, often using the same terms in contradictory ways. Amanda’s definition of backup levels follows the traditional Unix/BSD/Linux dump utility backup levels of 0-9, with level 0 being a full backup, and each level n being a backup of changes since the last backup of level n-1 or lower.
