@@ -1,3 +1,5 @@
+Learn Linux by referring following questions:
+
 * What did you learn yesterday/this week?
 * Talk about your preferred development/administration environment. (OS, Editor, Browsers, Tools etc.)
 * Tell me about the last major Linux project you finished.
