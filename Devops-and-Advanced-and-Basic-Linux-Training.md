@@ -173,3 +173,7 @@ tail
 * What are the advantages/disadvantages of script vs compiled program?
 * What's the relationship between continuous delivery and DevOps?
 * What are the important aspects of a system of continuous integration and deployment?
+
+### My favourite:
+* Which is the default authentication method in linux? 
+* How to prioritize hostname resolve?
