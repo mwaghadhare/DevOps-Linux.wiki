@@ -174,7 +174,7 @@ tail
 * What's the relationship between continuous delivery and DevOps?
 * What are the important aspects of a system of continuous integration and deployment?
 
-### My favourite:
+### My favorite:
 * Which is the default authentication method in linux? 
 * How to prioritize hostname resolve?
 * Linux boot up process. DNS and HTTP protocol internals. What is the Linux filesystem. What happens in the operation system while you are typing URL in your favourite browser and so forth.
