@@ -1,4 +1,5 @@
 **System Related Commands**
+
 These commands are used to view and manage Linux system-related information.
 1. uname                   :  Displays linux system information. With -a switch you can view all the information, with -r switch you can view kernel release information and with -o you can view OS information
 2. cat /etc/redhat_release :  Shows which version of redhat installed 
@@ -14,6 +15,7 @@ These commands are used to view and manage Linux system-related information.
 12. shutdown              :  Shuts down the system
 
 **Hardware Related Commands**
+
 These commands are used to view and manage hardware-related aspects of the Linux machine.
 13. dmesg                 : Displays all the messages from Kernel ring buffer. With -k switch you can view kernel messages and with -u you can view userspace messages
 14. cat /proc/cpuinfo     : Displays information about processes and CPUs of the system
