@@ -32,6 +32,7 @@ These commands are used to view and manage hardware-related aspects of the Linux
 24. badblocks -s /dev/sda : Tests for unreadable blocks on disk sda
 
 **Statistic Related Commands**
+
 These set of commands are used to view various kinds of stats of the Linux system
 25. mpstat 1                      : Displays processors related statistics
 26. vmstat 2                      : Displays virtual memory statistics
@@ -45,6 +46,7 @@ These set of commands are used to view various kinds of stats of the Linux syste
 32. watch df -h                   : Watches changeable disk usage continuously
 
 **User-Related Commands**
+
 These commands are used to manage Linux users
 33. id                                      : Shows the active user and group information. With -G switch you can view the IDs of groups
 34. last                                    : Shows a list of last logins on the system. Using -a switch you can add the hostname to the last column of the output
@@ -57,6 +59,7 @@ These commands are used to manage Linux users
 41. passwd user1                            : Changes the password of user1
 
 **File Related Commands**
+
 These commands are used to handle files and directories
 42. ls -al                                 : Displays all information about files/directories. This includes displaying all hidden files as well
 43. pwd                                    : Shows current directory path
@@ -88,6 +91,7 @@ These commands are used to handle files and directories
 63. tr                                     : Command for translating characters
 
 **Process Related Commands**
+
 These commands are used to handle Linux processes
 64. ps                       : Displays your currently active processes
     ps aux | grep 'telnet'   : Displays all process ids related to telnet process
@@ -101,6 +105,7 @@ These commands are used to handle Linux processes
     fg n                     : Brings job n to the foreground
 
 **File Permission Related Commands**
+
 These commands are used to change permissions of the files
 72. chmod octal file-name                    : Changes the permissions of file to octal
     chmod 777 /data/test.c                   : Sets rwx permission for owner , group and others
@@ -111,6 +116,7 @@ These commands are used to change permissions of the files
 74. chgrp group1 file                        : Changes the group ownership of the file to group1
 
 **Network Related Commands**
+
 These commands are used to view and edit network configurations related aspects of the system
 75. ifconfig -a        : Displays all network interface and set ip address
 76. ifconfig eth0      : Displays eth0 ethernet port ip address and details
@@ -129,6 +135,7 @@ These commands are used to view and edit network configurations related aspects 
 88. nslookup           : Resolves domain names to IP addresses
 
 **Compression / Archive Related Commands**
+
 These commands are used to compress and decompress files
 89. tar cf home.tar  home         : Creates a tar named home.tar containing home/
     tar xf file.tar               : Extracts the files from file.tar
@@ -138,12 +145,14 @@ These commands are used to compress and decompress files
     bzip2 -d file.bz2             : Decompress the file
 
 **Package Installation Related Commands**
+
 These commands are used to manage Linux packages
 92. rpm -i pkgname.rpm     : Installs rpm based package
     rpm -e pkgname         : Removes package
 93. make                   : Install from source file
 
 **Search Related Commands**
+
 These commands are used to search for files and patterns
 94. grep pattern files              : Searches for pattern in files
     grep -r pattern dir             : Searches recursively for pattern in dir
@@ -152,12 +161,14 @@ These commands are used to search for files and patterns
     find /home -size +10000k        : Finds files larger than 10000k in /home
 
 **Login Related Commands**
+
 These commands are used to log into another host
 97. ssh user@host              : Securely connect to a host as user
     ssh -p port $ user@host    : Connects to host using specific port
 98. telnet host                : Connects to the system using  telnet port
 
 **File Transfer Related Commands**
+
 These commands are used to copy files from one system to another system
 99. scp file.txt   server2:/tmp                  : Secure copy file.txt to remote host  /tmp folder
     scp nixsavy@server2:/www/*.html /www/tmp     : Copies *.html files from remote host to current host /www/tmp folder
@@ -166,6 +177,7 @@ These commands are used to copy files from one system to another system
     rsync -avz /home/apps $ linoxide@192.168.10.1:/backup  : Synchronize files/directories between the local and remote system with compression enabled
 
 **Disk Usage Related Commands**
+
 These commands are used to view disk statistics
 101.  df -h                          : Shows free space on mounted filesystems
      df -i                          : Shows free inodes on mounted filesystems
@@ -176,6 +188,7 @@ These commands are used to view disk statistics
 105. mount device-path mount-point  : Mounts a device to the device-path
 
 **Directory Traverse Related Commands**
+
 These commands are used to change the directory
 106. cd ..          : Goes up one level of the directory tree
      cd             : Goes to $HOME directory
