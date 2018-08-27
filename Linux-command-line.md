@@ -17,6 +17,7 @@ These commands are used to view and manage Linux system-related information.
 **Hardware Related Commands**
 
 These commands are used to view and manage hardware-related aspects of the Linux machine.
+
 13. dmesg                 : Displays all the messages from Kernel ring buffer. With -k switch you can view kernel messages and with -u you can view userspace messages
 14. cat /proc/cpuinfo     : Displays information about processes and CPUs of the system
 15. cat /proc/meminfo     : Displays details on hardware memory
