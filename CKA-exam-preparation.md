@@ -41,3 +41,6 @@ NOTE: if you ssh into another node, these aliases won’t work
 11. Know where you are in the cluster. Some questions require you to ssh onto different nodes. When you do sudo -i on the node you need to logout twice to return to the previous node.
 
 12. Use Kubernetes cheat sheets from Kubernetes docs they have a lot of commands that are helpful. You can search for cheat sheet in the search box and goto first link
+
+I referred this Udemy course:
+https://www.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/
