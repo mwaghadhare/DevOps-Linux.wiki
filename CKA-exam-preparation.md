@@ -42,5 +42,14 @@ NOTE: if you ssh into another node, these aliases won’t work
 
 12. Use Kubernetes cheat sheets from Kubernetes docs they have a lot of commands that are helpful. You can search for cheat sheet in the search box and goto first link
 
+
+Timeline:
+
+Started with Mumshad’s course on CKA in June first week.
+I finished the course in 3 weeks.
+Booked the CKAD for 2 weeks from the day I finished the course
+Practiced for 2 weeks using Mumshad’s practice test and Labs, Linux Academy practice test, also found some useful free labs on the Kubernetes.io website with KataKoda playground.
+I also used KodeKloud’s game of pods for improving my Kubernetes concepts.
+
 I referred this Udemy course:
 https://www.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/
