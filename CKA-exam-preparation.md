@@ -51,5 +51,10 @@ Booked the CKAD for 2 weeks from the day I finished the course
 Practiced for 2 weeks using Mumshad’s practice test and Labs, Linux Academy practice test, also found some useful free labs on the Kubernetes.io website with KataKoda playground.
 I also used KodeKloud’s game of pods for improving my Kubernetes concepts.
 
+Crack CKA by going through this vdo tips:
+
+https://m.youtube.com/watch?feature=youtu.be&v=d8IYCrF8jbk
+
+
 I referred this Udemy course:
 https://www.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/
