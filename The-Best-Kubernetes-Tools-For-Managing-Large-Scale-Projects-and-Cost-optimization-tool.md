@@ -4,7 +4,7 @@ Kubernetes raised the bar on the competition. Now a mature technology, organizat
 In this article, we’ll take a look at the best tools for Kubernetes. These tools will compliment K8s and boost your development operations so you can get more from Kubernetes.
 
 ## Kubernetes Deployment Tools:
-###1. Helm:
+### 1. Helm:
 Helm is a newer configuration management tool within the Kubernetes world. It uses a YAML file form called Charts which are similar to a Debian, an Apt, or a Yum RPM. Charts are used to describe, install, and update Kubernetes. They are prototypical, and support even the most complex Kubernetes services. Charts are thoughtfully built to be easily produced and maintained. They can be exchanged, used for Kubernetes publishing, and contain a kit description and at least one example. Templates contain manifest files on Kubernetes and can be reused several times for deployment. If more than one instance of the same chart is mounted, a new release will be produced.
 
 ### 2.Apollo:
