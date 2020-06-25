@@ -5,22 +5,28 @@ In this article, we’ll take a look at the best tools for Kubernetes. These too
 
 ## Kubernetes Deployment Tools:
 ###1. Helm:
+
 Helm is a newer configuration management tool within the Kubernetes world. It uses a YAML file form called Charts which are similar to a Debian, an Apt, or a Yum RPM. Charts are used to describe, install, and update Kubernetes. They are prototypical, and support even the most complex Kubernetes services. Charts are thoughtfully built to be easily produced and maintained. They can be exchanged, used for Kubernetes publishing, and contain a kit description and at least one example. Templates contain manifest files on Kubernetes and can be reused several times for deployment. If more than one instance of the same chart is mounted, a new release will be produced.
 
 ### 2.Apollo:
+
 Apollo offers a Kubernetes Control UI that allows logs to be viewed and you can revert to a deployment version with just a simple click. It also offers a pattern of versatile permissions and is a lightweight tool for continuous deployment. Apollo can add to any existing construction cycle and only needs to be informed of a "ready artifact." This Kubernetes management tool enables users to control several Kubernetes clusters. These clusters can have different namespaces. The live querying function lets you show the latest deployment status and allows visualization of pod status, reading logs, and restarting pods.
 
 ### 3. Kubespray:
+
 Kubespray is a Kubernetes management tool that works through Ansible roles. It supports AWS, Google Cloud Environment, Azure, and OpenStack. Kubespray benefits those familiar with Ansible, but with a slight learning curve, making both provisioning and management possible through a single tool. Kubespray enables continuous integration tests and support is available for most Linux distros.
 
 ## The Best Kubernetes CLI Tools:
 ### 1. Kubectl:
+
 Kubectl is the default Kubernetes CLI Tool and supports all of the Kubernetes based operations. Nodes are detected in the $HOME directory via the config file. Kubectl accepts additional kubeconfig files as well. Simply set the variable to the appropriate location - you can do this with the –kubeconfig flag, too. Docker users can communicate with the API server using kubectl. Kubectl commands are similar to Docker commands, with just a few small variations.
 
 ### 2. Kubectx:
+
 Both of these Kubernetes instruments are accessible via a shared repo. Over kubectl they have additional functions. In multi-cluster environments, kubectx is a useful method that can be used to switch context among clusters. One major benefit of kubectx is the ability to disguise cluster names. This feature enables context switching with the "kubectx [disguise]" command. kubectx knows the previous context. This memory allows "kubectx-." to turn back (note: kubectx isn't available for Windows).
 
 ### 3. Kube-shell:
+
 Kube-shell can be used to complement kubectl - it’s formed on top of kubectl and improves performance by rendering commands auto-complete. It suggests commands based on certain values that are typed. Kube-shell includes explanations in-line until the commands are executed. Another critical feature is cycling from previous functions, which can be achieved by clicking the arrow keys.
 
 ## What Are Kubernetes Security Tools?
